@@ -21,7 +21,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Church","name":"Iglesia Asambleas de Dios Cristo la Vid Verdadera","url":"https://iglesiaasambleasdediosquibdo.org/","logo":"https://iglesiaasambleasdediosquibdo.org/img/logo.png","image":"https://iglesiaasambleasdediosquibdo.org/img/familia-1600.webp","address":{"@type":"PostalAddress","streetAddress":"Carrera 12 # 12-32, barrio La Playita","addressLocality":"Quibdó","addressRegion":"Chocó","addressCountry":"CO"},"telephone":"+57 312 7916133","email":"iglesiaasambleadedios1@outlook.es","openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":"Wednesday","opens":"18:00","closes":"19:30"},{"@type":"OpeningHoursSpecification","dayOfWeek":"Sunday","opens":"09:00","closes":"11:30"}],"sameAs":["https://www.facebook.com/profile.php?id=100069756055326"],"founder":{"@type":"Person","name":"Carlos Isaías Segura Macea","jobTitle":"Pastor"}}
+{"@context":"https://schema.org","@type":"Church","name":"Iglesia Asambleas de Dios Cristo la Vid Verdadera","url":"https://iglesiaasambleasdediosquibdo.org/","logo":"https://iglesiaasambleasdediosquibdo.org/img/logo.png","image":"https://iglesiaasambleasdediosquibdo.org/img/familia-1600.webp","address":{"@type":"PostalAddress","streetAddress":"Carrera 12 # 12-32, barrio La Playita","addressLocality":"Quibdó","addressRegion":"Chocó","addressCountry":"CO"},"telephone":"+57 310 4589543","email":"isaiasdelreinodedios@hotmail.com","openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":"Sunday","opens":"09:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":"Wednesday","opens":"17:30"},{"@type":"OpeningHoursSpecification","dayOfWeek":"Saturday","opens":"17:00"}],"sameAs":["https://www.facebook.com/profile.php?id=100069756055326"],"founder":{"@type":"Person","name":"Carlos Isaías Segura Macea","jobTitle":"Pastor"}}
 </script>
 <style>
 :root{--rojo:#d4161d;--rojo-osc:#a50f15;--negro:#111;--gris:#555;--crema:#faf6f1;--verde:#3e7d32;--borde:#e8e1d8;--r:18px}
@@ -139,7 +139,7 @@ section{padding:clamp(64px,10vw,110px) 0}
 .dato .ico{flex:none;width:44px;height:44px;border-radius:50%;display:grid;place-items:center;background:var(--crema)}
 .dato .ico svg{width:22px;height:22px;stroke:var(--rojo);fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
 .dato strong{display:block}
-.dato span{color:var(--gris)}
+.dato span{color:var(--gris)}.horarios b{color:var(--negro);font-weight:600}.horarios small{font-size:.85rem;display:inline-block;margin-bottom:.35rem}
 .mapa{border-radius:var(--r);overflow:hidden;border:1px solid var(--borde);aspect-ratio:4/3;background:var(--crema)}
 .mapa iframe{width:100%;height:100%;border:0}
 @media (max-width:860px){.visitanos .grid{grid-template-columns:1fr}}
@@ -190,7 +190,7 @@ footer a{text-decoration:none}footer a:hover{color:#fff}
   <h1>Iglesia Asambleas de Dios</h1>
   <p class="sub">Cristo la Vid Verdadera · Quibdó, Chocó</p>
   <blockquote class="versiculo">“Yo soy la vid, vosotros los pámpanos.”<cite>Juan 15:5</cite></blockquote>
-  <p class="horario-portada">Domingos 9:00 a. m. · Miércoles 6:00 p. m.</p>
+  <p class="horario-portada">Domingos 9:00 a. m. · Miércoles 5:30 p. m. · Sábados 5:00 p. m. (jóvenes)</p>
   <div class="acciones">
    <a class="btn btn-rojo" href="#visitanos">Visítanos</a>
    <a class="btn btn-claro" href="#ministerios">Conoce los ministerios</a>
@@ -232,7 +232,7 @@ footer a{text-decoration:none}footer a:hover{color:#fff}
   <div class="tarjetas">
    <div class="tarjeta aparece"><div class="num">01</div><h3>Evangelismo</h3><p>Llevamos el mensaje de Jesús a las calles, barrios y veredas de Quibdó y el Chocó.</p></div>
    <div class="tarjeta aparece"><div class="num">02</div><h3>Hombres</h3><p>Formamos hombres de fe, buenos padres, esposos y líderes en su hogar y su comunidad.</p></div>
-   <div class="tarjeta aparece"><div class="num">03</div><h3>Jóvenes</h3><p>Un espacio para que los jóvenes crezcan en Dios, hagan amistades sanas y descubran su propósito.</p></div>
+   <div class="tarjeta aparece"><div class="num">03</div><h3>Jóvenes</h3><p>Un espacio para que los jóvenes crezcan en Dios, hagan amistades sanas y descubran su propósito. Nos vemos los sábados a las 5:00 p. m. en La Yesquita.</p></div>
    <div class="tarjeta aparece"><div class="num">04</div><h3>Social</h3><p>Servimos a las familias que más lo necesitan, mostrando el amor de Cristo con hechos.</p></div>
   </div>
  </div>
@@ -273,10 +273,10 @@ footer a{text-decoration:none}footer a:hover{color:#fff}
    <span class="eti">Te esperamos</span>
    <h2 style="font-size:clamp(1.9rem,4vw,2.8rem);margin-bottom:1rem">Visítanos</h2>
    <p style="color:var(--gris);margin-bottom:1rem">Ven tal como eres. Será una alegría recibirte a ti y a tu familia.</p>
-   <div class="dato"><div class="ico"><svg viewBox="0 0 24 24"><path d="M12 22s7-7 7-12a7 7 0 0 0-14 0c0 5 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg></div><div><strong>Dirección</strong><span>Carrera 12 # 12-32, barrio La Playita<br>Quibdó, Chocó, Colombia</span></div></div>
-   <div class="dato"><div class="ico"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div><div><strong>Horarios de culto</strong><span>Miércoles: 6:00 p. m. a 7:30 p. m.<br>Domingos: 9:00 a. m. a 11:30 a. m.</span></div></div>
-   <div class="dato"><div class="ico"><svg viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg></div><div><strong>Teléfono</strong><span><a href="tel:+573127916133">312 791 6133</a></span></div></div>
-   <div class="dato"><div class="ico"><svg viewBox="0 0 24 24"><path d="M3 5h18v14H3z"/><path d="m3 7 9 6 9-6"/></svg></div><div><strong>Correo</strong><span><a href="mailto:iglesiaasambleadedios1@outlook.es">iglesiaasambleadedios1@outlook.es</a></span></div></div>
+   <div class="dato"><div class="ico"><svg viewBox="0 0 24 24"><path d="M12 22s7-7 7-12a7 7 0 0 0-14 0c0 5 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg></div><div><strong>Dónde nos reunimos</strong><span>Templo principal: Carrera 12 # 12-32, barrio La Playita<br>Sede La Yesquita: la 20, barrio La Yesquita<br>Quibdó, Chocó, Colombia</span></div></div>
+   <div class="dato"><div class="ico"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div><div><strong>Horarios de culto</strong><span class="horarios"><b>Domingos · 9:00 a. m.</b> Culto general<br><small>La Playita, Cra 12 # 12-32</small><br><b>Miércoles · 5:30 p. m.</b> Culto<br><small>La 20, barrio La Yesquita</small><br><b>Sábados · 5:00 p. m.</b> Culto de jóvenes<br><small>La 20, barrio La Yesquita</small></span></div></div>
+   <div class="dato"><div class="ico"><svg viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg></div><div><strong>Celular del pastor</strong><span><a href="tel:+573104589543">310 458 9543</a></span></div></div>
+   <div class="dato"><div class="ico"><svg viewBox="0 0 24 24"><path d="M3 5h18v14H3z"/><path d="m3 7 9 6 9-6"/></svg></div><div><strong>Correo</strong><span><a href="mailto:isaiasdelreinodedios@hotmail.com">isaiasdelreinodedios@hotmail.com</a></span></div></div>
    <div class="dato"><div class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 8h3V4h-3a4 4 0 0 0-4 4v3H7v4h3v7h4v-7h3l1-4h-4V8z"/></svg></div><div><strong>Facebook</strong><span><a href="https://www.facebook.com/profile.php?id=100069756055326" target="_blank" rel="noopener">Iglesia Asambleas de Dios Cristo la Vid Verdadera</a></span></div></div>
    <div style="margin-top:1.6rem;display:flex;gap:.7rem;flex-wrap:wrap"><a class="btn btn-rojo" href="https://www.google.com/maps/search/?api=1&query=Carrera+12+%2312-32+La+Playita+Quibd%C3%B3+Choc%C3%B3" target="_blank" rel="noopener">Cómo llegar</a> <a class="btn btn-fb" href="https://www.facebook.com/profile.php?id=100069756055326" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 8h3V4h-3a4 4 0 0 0-4 4v3H7v4h3v7h4v-7h3l1-4h-4V8z"/></svg> Síguenos en Facebook</a></div>
   </div>
@@ -289,7 +289,7 @@ footer a{text-decoration:none}footer a:hover{color:#fff}
  <div class="wrap aparece">
   <h2>Dios tiene un propósito para tu vida</h2>
   <p>Si necesitas oración, consejo o quieres conocer más de Jesús, acércate. Te recibimos con los brazos abiertos.</p>
-  <div class="acciones"><a class="btn btn-rojo" href="#visitanos">Quiero visitarlos</a><a class="btn btn-claro" href="tel:+573127916133">Llamar al 312 791 6133</a></div>
+  <div class="acciones"><a class="btn btn-rojo" href="#visitanos">Quiero visitarlos</a><a class="btn btn-claro" href="tel:+573104589543">Llamar al 310 458 9543</a></div>
  </div>
 </section>
 </main>
@@ -298,7 +298,7 @@ footer a{text-decoration:none}footer a:hover{color:#fff}
  <div class="wrap">
   <div class="fila">
    <img class="horiz" src="img/logo-horizontal.png" alt="Asambleas de Dios Cristo la Vid Verdadera, Quibdó - Chocó" width="350" height="45">
-   <div>Carrera 12 # 12-32, barrio La Playita · Quibdó, Chocó<br><a href="tel:+573127916133">312 791 6133</a> · <a href="mailto:iglesiaasambleadedios1@outlook.es">iglesiaasambleadedios1@outlook.es</a></div>
+   <div>Carrera 12 # 12-32, barrio La Playita · Quibdó, Chocó<br><a href="tel:+573104589543">310 458 9543</a> · <a href="mailto:isaiasdelreinodedios@hotmail.com">isaiasdelreinodedios@hotmail.com</a></div>
    <div class="redes"><a href="https://www.facebook.com/profile.php?id=100069756055326" target="_blank" rel="noopener" aria-label="Facebook de la iglesia"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 8h3V4h-3a4 4 0 0 0-4 4v3H7v4h3v7h4v-7h3l1-4h-4V8z"/></svg></a></div>
   </div>
   <div class="creditos">
