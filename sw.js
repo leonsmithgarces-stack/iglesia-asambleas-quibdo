@@ -1,4 +1,4 @@
-const V='iad-v2';
+const V='iad-v3';
 const BASE=['./','index.html','favicon.png','img/logo.png','img/logo-horizontal.png','img/congregacion-800.webp','img/familia-800.webp'];
 self.addEventListener('install',e=>{e.waitUntil(caches.open(V).then(c=>c.addAll(BASE)));self.skipWaiting()});
 self.addEventListener('activate',e=>{e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(n=>n!==V).map(n=>caches.delete(n)))));self.clients.claim()});
