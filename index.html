@@ -95,6 +95,24 @@ section{padding:clamp(64px,10vw,110px) 0}
 .pastor span{color:var(--gris);font-size:.92rem}
 @media (max-width:860px){.bienvenida .grid{grid-template-columns:1fr}}
 
+.mision{background:#f3f8ef}
+.mv{display:grid;grid-template-columns:1fr 1fr;gap:clamp(2rem,5vw,4rem);align-items:center}
+.mv h2{font-size:clamp(1.9rem,4vw,2.8rem);margin-bottom:1.4rem}
+.mv-item{padding:1.2rem 1.4rem;background:#fff;border-radius:14px;border-left:5px solid var(--verde);margin-bottom:1rem;box-shadow:0 6px 20px rgba(62,125,50,.08)}
+.mv-item h3{font-family:Inter,sans-serif;font-size:.85rem;letter-spacing:.14em;text-transform:uppercase;color:var(--verde);margin-bottom:.3rem}
+.mv-item p{font-family:Fraunces,Georgia,serif;font-size:1.25rem;line-height:1.4}
+.mv-foto{border-radius:var(--r);overflow:hidden;box-shadow:0 20px 50px rgba(0,0,0,.15);background:#fff}
+.mv-foto img{width:100%;aspect-ratio:16/10;object-fit:cover}
+.mv-foto figcaption{padding:.7rem 1rem;font-size:.88rem;color:var(--gris)}
+.valores{margin-top:clamp(2.5rem,5vw,3.5rem);background:var(--verde);color:#fff;border-radius:24px;padding:clamp(1.8rem,4vw,2.8rem)}
+.valores h3{font-size:clamp(1.5rem,3vw,2rem);margin-bottom:1.3rem}
+.valores ul{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:1rem}
+.valores li{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.2);border-radius:14px;padding:1rem 1.2rem}
+.valores li strong{display:block;font-size:1.02rem;margin-bottom:.2rem}
+.valores li span{font-size:.85rem;opacity:.85}
+@media (max-width:960px){.valores ul{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:860px){.mv{grid-template-columns:1fr}}
+@media (max-width:560px){.valores ul{grid-template-columns:1fr}}
 .creemos{background:var(--negro);color:#fff}
 .creemos .titulo p{color:#bbb}
 .verdades{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem}
@@ -170,6 +188,7 @@ footer a{text-decoration:none}footer a:hover{color:#fff}
   <button class="menu-btn" aria-label="Abrir menú" aria-expanded="false" id="menuBtn">☰</button>
   <nav id="menu"><ul>
    <li><a href="#nosotros">Nosotros</a></li>
+   <li><a href="#mision">Misión</a></li>
    <li><a href="#creemos">Lo que creemos</a></li>
    <li><a href="#ministerios">Ministerios</a></li>
    <li><a href="#educacion">Centro Educativo</a></li>
@@ -211,6 +230,31 @@ footer a{text-decoration:none}footer a:hover{color:#fff}
    </div>
   </div>
   <div class="foto aparece"><img src="img/familia-800.webp" srcset="img/familia-800.webp 800w, img/familia-1600.webp 1600w" sizes="(max-width:860px) 92vw, 500px" alt="Hermanos de la iglesia reunidos" loading="lazy"></div>
+ </div>
+</section>
+
+<section class="mision" id="mision">
+ <div class="wrap">
+  <div class="mv">
+   <div class="mv-texto aparece">
+    <span class="eti" style="color:var(--verde)">Quiénes somos</span>
+    <h2>Visión y misión</h2>
+    <div class="mv-item"><h3>Visión</h3><p>Existimos para extender el reino de Dios en el Chocó y otras culturas.</p></div>
+    <div class="mv-item"><h3>Misión</h3><p>Por amor, hacemos discípulos para que adoren y sirvan a Dios.</p></div>
+   </div>
+   <figure class="mv-foto aparece"><img src="img/jovenes-orando-800.webp" srcset="img/jovenes-orando-800.webp 800w, img/jovenes-orando-1600.webp 1040w" sizes="(max-width:860px) 92vw, 540px" alt="Jóvenes de la iglesia orando juntos en la cancha" loading="lazy"><figcaption>Nuestros jóvenes orando juntos antes de jugar</figcaption></figure>
+  </div>
+  <div class="valores aparece">
+   <h3>Nuestros valores</h3>
+   <ul>
+    <li><strong>Servimos discipulando</strong><span>San Mateo 28:20</span></li>
+    <li><strong>Adoramos obedeciendo a Dios</strong><span>1 Juan 5:3</span></li>
+    <li><strong>Actuamos con integridad</strong><span>Tito 2:7</span></li>
+    <li><strong>Tenemos fe para los resultados</strong><span>Hebreos 11:1</span></li>
+    <li><strong>Somos direccionados en la oración</strong><span>Efesios 6:18</span></li>
+    <li><strong>Evangelizamos por amor</strong><span>1 Tesalonicenses 3:13</span></li>
+   </ul>
+  </div>
  </div>
 </section>
 
@@ -262,7 +306,8 @@ footer a{text-decoration:none}footer a:hover{color:#fff}
    <figure class="g4 aparece"><img src="img/alabanza-800.webp" data-grande="img/alabanza-1600.webp" alt="Alabanza en el culto" loading="lazy"></figure>
    <figure class="aparece"><img src="img/congregacion-800.webp" data-grande="img/congregacion-1600.webp" alt="Congregación reunida" loading="lazy"></figure>
    <figure class="aparece"><img src="img/hermano-800.webp" data-grande="img/hermano-1600.webp" alt="Hermano de la comunidad" loading="lazy"></figure>
-   <figure class="g4 aparece"><img src="img/rio-atrato-800.webp" data-grande="img/rio-atrato-1600.webp" alt="Atardecer en el río Atrato" loading="lazy"></figure>
+   <figure class="aparece"><img src="img/jovenes-orando-800.webp" data-grande="img/jovenes-orando-1600.webp" alt="Jóvenes orando en la cancha" loading="lazy"></figure>
+   <figure class="aparece"><img src="img/rio-atrato-800.webp" data-grande="img/rio-atrato-1600.webp" alt="Atardecer en el río Atrato" loading="lazy"></figure>
   </div>
  </div>
 </section>
